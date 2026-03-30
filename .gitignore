@@ -1,0 +1,11 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+local_exchange
+local_exchange-*
+testdata/
+*.env
+*.pem
+*.key
